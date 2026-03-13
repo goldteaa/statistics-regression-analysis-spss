@@ -61,6 +61,14 @@ The statistical models successfully demonstrate how regression analysis and time
 
 ---
 
+## Full Project Report
+
+A detailed statistical analysis including regression modeling and forecasting can be found in the project report.
+
+📄 **PDF Version**
+
+[Open Full Report](report/statistical_analysis_report.pdf)
+
 ## Project Structure
 
 ```
